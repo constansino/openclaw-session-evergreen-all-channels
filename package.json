@@ -1,0 +1,11 @@
+{
+  "name": "openclaw-session-evergreen-all-channels",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Disable 4AM daily session reset for all OpenClaw channels via persistent config patch.",
+  "license": "MIT",
+  "scripts": {
+    "apply": "node scripts/apply.mjs --config ~/.openclaw/openclaw.json",
+    "rollback": "node scripts/rollback-default-daily.mjs --config ~/.openclaw/openclaw.json"
+  }
+}

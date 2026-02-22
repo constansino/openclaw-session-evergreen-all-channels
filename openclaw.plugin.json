@@ -1,0 +1,9 @@
+{
+  "id": "session-evergreen-all-channels",
+  "channels": [],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

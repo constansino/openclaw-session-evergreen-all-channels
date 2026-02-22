@@ -1,0 +1,8 @@
+{
+  "session": {
+    "reset": {
+      "mode": "idle",
+      "idleMinutes": 52560000
+    }
+  }
+}
